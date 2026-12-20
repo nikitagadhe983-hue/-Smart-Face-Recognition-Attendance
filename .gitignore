@@ -1,0 +1,10 @@
+dataset/
+attendance/
+trainer.yml
+labels.txt
+person_roles.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
